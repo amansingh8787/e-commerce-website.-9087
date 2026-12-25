@@ -1,10 +1,10 @@
 /* ====== EDIT ONLY THIS FILE (shop details + products) ====== */
 const CONFIG = {
-  shopName: "Aftab Fashion Wear",
+  shopName: "Aftab Fashion ",
   tagline: "Quality clothing at fair prices.",
-  whatsapp: "919999999999",              // <-- put your WhatsApp number: 91 + 10 digits, no + or spaces
-  email: "amansingh98821@gmail.com",
-  city: "New Delhi, India",              // <-- put your shop city/address
+  whatsapp: "919508694",              // <-- put your WhatsApp number: 91 + 10 digits, no + or spaces
+  email: "shamsharma5446@gmail.com",
+  city: "Faridabad, India",              // <-- put your shop city/address
   freeShipAbove: 499,                   // free delivery above this amount
   shipCharge: 10
 };
